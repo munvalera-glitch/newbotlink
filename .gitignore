@@ -1,0 +1,23 @@
+# Секретные ключи — хранятся локально, НЕ в Git
+config.py
+
+# Расширение 2Captcha (содержит API-ключ внутри)
+2captcha-solver/
+
+# Тестовые скриншоты и временные файлы
+*.png
+_frag_*.png
+long_*.png
+screenshot_*.png
+final_split_*.png
+
+# Тестовые скрипты
+test_*.py
+
+# Прочее
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+saved_site/
+images/
